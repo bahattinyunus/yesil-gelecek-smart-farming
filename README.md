@@ -4,9 +4,6 @@
 
 # • Yesil Gelecek Platformu
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *Tarımın Geleceğini, Teknolojiyle Yeniden Tasarlıyoruz*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
